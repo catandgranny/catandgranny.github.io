@@ -107,13 +107,11 @@ const defaultAlt = alternates.find((alt) => alt.lang === 'en') ?? alternates[0];
 
     <slot name="footer" />
 
-    <!-- Cloudflare Web Analytics -->
     <script
       is:inline
-      type="module"
-      src="https://static.cloudflareinsights.com/beacon.min.js"
-      data-cf-beacon='{"token": "7cb1be994d904290895ed77cb97891ef"}'
+      defer
+      src="https://umami.toolpings.com/script.js"
+      data-website-id="7b24a1cb-8853-4023-be2f-5a6727d35438"
     ></script>
-    <!-- End Cloudflare Web Analytics -->
   </body>
 </html>
